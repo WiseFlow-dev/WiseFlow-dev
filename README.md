@@ -16,14 +16,12 @@
 
 ---
 
-### 🚀 Featured Engineering & Design Studios
+### 🚀 Featured Engineering & Design Projects
 
 | Project Repository | Description | Stack | Live Studio / Showcase |
 | :--- | :--- | :--- | :--- |
 | 🎬 **[motomation-motion-studio](https://github.com/WiseFlow-dev/motomation-motion-studio)** | Motion design studio for SaaS — 15s concept ads built in code | Remotion, React, TypeScript | [motomation.design](https://motomation.design) |
 | 🌐 **[wiseflow-web-landing](https://github.com/WiseFlow-dev/wiseflow-web-landing)** | WiseFlow Web App & Landing Page | React 18, Vite, Tailwind, GSAP | [wiseflowapp.com](https://wiseflowapp.com) |
-| 🎨 **[motomation-design-portfolio](https://github.com/WiseFlow-dev/motomation-design-portfolio)** | Motomation Design Showcase | HTML5, CSS3, JavaScript | [motomation.design](https://motomation.design) |
-| 📽️ **[wiseflow-remotion-motionengine](https://github.com/WiseFlow-dev/wiseflow-remotion-motionengine)** | Remotion Video Generation Engine | Remotion 4.0, React, TypeScript | Video Engine |
 | 🗄️ **[wiseflow-backend-supabase](https://github.com/WiseFlow-dev/wiseflow-backend-supabase)** | Database Architecture & RLS Policies | Supabase, PostgreSQL, Deno | Backend Infra |
 
 ---
