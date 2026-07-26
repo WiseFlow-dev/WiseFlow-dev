@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/WiseFlow-dev/wiseflow-web-landing/main/hero_banner.png" alt="WiseFlow Platform Banner" width="100%"/>
-</p>
-
 <h1 align="center">Hi there, I'm WiseFlow-dev 👋</h1>
 
 <p align="center">
