@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm WiseFlow-dev 👋</h1>
 
 <p align="center">
-  <b>Motion Design & Full-Stack Developer | Mobile & Web Engineering</b>
+  <b>Android & Full-Stack Developer | Mobile & Web Engineering</b>
 </p>
 
 <p align="center">
@@ -20,6 +20,7 @@
 
 | Project Repository | Description | Stack | Live Studio / Showcase |
 | :--- | :--- | :--- | :--- |
+| 📲 **[WiseFlow---Native-Android-App-Showcase-Kotlin-Jetpack-Compose-Bank-Sync-.](https://github.com/WiseFlow-dev/WiseFlow---Native-Android-App-Showcase-Kotlin-Jetpack-Compose-Bank-Sync-.)** | WiseFlow - Native Android App Showcase (Kotlin, Jetpack Compose, Bank Sync) | Kotlin, Jetpack Compose, Room DB | Android App |
 | 🎬 **[motomation-motion-studio](https://github.com/WiseFlow-dev/motomation-motion-studio)** | Motion design studio for SaaS — 15s concept ads built in code | Remotion, React, TypeScript | [motomation.design](https://motomation.design) |
 | 🌐 **[wiseflow-web-landing](https://github.com/WiseFlow-dev/wiseflow-web-landing)** | WiseFlow Web App & Landing Page | React 18, Vite, Tailwind, GSAP | [wiseflowapp.com](https://wiseflowapp.com) |
 | 🗄️ **[wiseflow-backend-supabase](https://github.com/WiseFlow-dev/wiseflow-backend-supabase)** | Database Architecture & RLS Policies | Supabase, PostgreSQL, Deno | Backend Infra |
