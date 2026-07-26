@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/WiseFlow-dev/WiseFlow-appkt/main/expense-blue.png" alt="WiseFlow Logo" width="100"/>
+  <img src="https://raw.githubusercontent.com/WiseFlow-dev/wiseflow-web-landing/main/hero_banner.png" alt="WiseFlow Platform Banner" width="100%"/>
 </p>
 
 <h1 align="center">Hi there, I'm WiseFlow-dev 👋</h1>
@@ -15,19 +15,19 @@
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
   <img src="https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 </p>
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Featured Engineering & Design Projects
 
-| Project | Description | Stack | Preview |
+| Project Repository | Visual Preview | Stack | Live / Showcase |
 | :--- | :--- | :--- | :--- |
-| 📲 **[WiseFlow-appkt](https://github.com/WiseFlow-dev/WiseFlow-appkt)** | Offline-first Android app with automated bank sync (Plaid/TrueLayer) | Kotlin, Compose, Room, Supabase | Mobile App |
-| 🌐 **[wiseflow-web-landing](https://github.com/WiseFlow-dev/wiseflow-web-landing)** | Official web landing page for WiseFlow | React 18, Vite, Tailwind, GSAP | [wiseflowapp.com](https://wiseflowapp.com) |
-| 🎨 **[motomation-design-portfolio](https://github.com/WiseFlow-dev/motomation-design-portfolio)** | Agency portfolio & UI/UX showcase | HTML5, CSS3, JavaScript | [motomation.design](https://motomation.design) |
-| 📽️ **[wiseflow-remotion-motionengine](https://github.com/WiseFlow-dev/wiseflow-remotion-motionengine)** | Programmatic video generation pipeline | Remotion 4.0, React, TypeScript | Video Engine |
-| 🗄️ **[wiseflow-backend-supabase](https://github.com/WiseFlow-dev/wiseflow-backend-supabase)** | PostgreSQL schema, RLS policies, Edge Functions | Supabase, PostgreSQL, Deno | Backend Architecture |
+| 🌐 **[wiseflow-web-landing](https://github.com/WiseFlow-dev/wiseflow-web-landing)** | WiseFlow Web App & Landing Page | React 18, Vite, Tailwind, GSAP | [wiseflowapp.com](https://wiseflowapp.com) |
+| 🎨 **[motomation-design-portfolio](https://github.com/WiseFlow-dev/motomation-design-portfolio)** | Motomation Design Showcase | HTML5, CSS3, JavaScript | [motomation.design](https://motomation.design) |
+| 📽️ **[wiseflow-remotion-motionengine](https://github.com/WiseFlow-dev/wiseflow-remotion-motionengine)** | Remotion Video Generation Engine | Remotion 4.0, React, TypeScript | Video Engine |
+| 🗄️ **[wiseflow-backend-supabase](https://github.com/WiseFlow-dev/wiseflow-backend-supabase)** | Database Architecture & RLS Policies | Supabase, PostgreSQL, Deno | Backend Infra |
 
 ---
 
